@@ -1,0 +1,26 @@
+# Build folders
+bin/
+obj/
+
+# User files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# Environment files
+appsettings.Development.json
+
+# Node (if UI inside)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
